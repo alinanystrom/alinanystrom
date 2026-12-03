@@ -4,19 +4,16 @@
 
 ## Hi, I'm Alina
 
-I'm an IT Security student working towards becoming a cybersecurity specialist. I use this space to document my hands-on labs, experiments and projects as I develop my technical skills.
+I'm an IT Security student with a professional background in Technical Second Line Support. I use this space to document my hands-on labs, experiments and projects as I develop my technical skills.
 
 ## About Me
 - 🎓 Studying IT Security
 - 🛡️ Interested in Blue Team, Threat Detection and DFIR
 - 💻 Learning through practical exercises and security labs
-
-## Currently Learning
-- Security Monitoring & Log Analysis
-- Network Traffic Analysis
-- Incident Detection & Investigation
+- 🔎 Looking for an internship from Autumn 2027 to Spring 2028
 
 ## Tools & Technologies
+- Wireshark
 - Windows Server & Active Directory
 - PowerShell
 - Cisco Packet Tracer
@@ -24,8 +21,15 @@ I'm an IT Security student working towards becoming a cybersecurity specialist. 
 - VirtualBox
 - TryHackMe
 
+## Currently Learning
+- Security Monitoring & Log Analysis
+- Network Traffic Analysis
+- Threat Detection & Investigation
+- Practical cybersecurity through TryHackMe
+
 ## Projects
-- [Hyper-V Windows Logon Auditing Lab](https://github.com/alinanystrom/hyperv-windows-login-audit): a beginner lab where I audit successful and failed Windows logons (events 4624/4625) with Event Viewer and PowerShell.
+- [Wireshark Network Traffic Investigation Lab](https://github.com/alinanystrom/wireshark-network-traffic-investigation): Hands-on Wireshark lab focused on network traffic analysis, suspicious DNS activity and threat detection.
+- [Hyper-V Windows Logon Auditing Lab](https://github.com/alinanystrom/hyperv-windows-login-audit): A beginner lab where I audit successful and failed Windows logons (events 4624/4625) with Event Viewer and PowerShell.
 
 ## Get in touch
 - LinkedIn: https://www.linkedin.com/in/alina-nyström-616ba8150/
