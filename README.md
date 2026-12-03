@@ -4,7 +4,7 @@
 
 ## Hi, I'm Alina
 
-I'm an IT Security student with a professional background in Technical Second Line Support. I use this space to document my hands-on labs, experiments and projects as I develop my technical skills.
+I'm an IT Security student with a professional background in Technical Second Line Support. I use this space to document my hands-on labs, experiments and projects as I develop my technical skills in cybersecurity.
 
 ## About Me
 - 🎓 Studying IT Security
