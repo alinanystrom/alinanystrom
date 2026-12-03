@@ -12,14 +12,16 @@ I'm an IT Security student with a professional background in Technical Second Li
 - 💻 Learning through practical exercises and security labs
 - 🔎 Looking for an internship from Autumn 2027 to Spring 2028
 
-## Tools & Technologies
-- Wireshark
+## Technologies & Skills
+- Wireshark & Network Traffic Analysis
+- Windows Event Log Analysis
 - Windows Server & Active Directory
 - PowerShell
+- Network Configuration & Troubleshooting
+- TCP/IP, DNS & Network Protocols
 - Cisco Packet Tracer
-- Hyper-V
-- VirtualBox
-- TryHackMe
+- Hyper-V & VirtualBox
+- Security Monitoring Fundamentals
 
 ## Currently Learning
 - Security Monitoring & Log Analysis
